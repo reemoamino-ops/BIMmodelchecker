@@ -110,7 +110,8 @@ public class AutoFixRunnerTests
 
         Assert.Equal(new AutoFixRunner.FixOutcome(1, 1), result);
         Assert.Equal("", store.Committed(1));
-        Assert.Equal("D-001", store.Committed(2));
+        // D-001 is planned for the read-only door and left unused; no duplicate or overwrite results.
+        Assert.Equal("D-002", store.Committed(2));
     }
 
     [Fact]
