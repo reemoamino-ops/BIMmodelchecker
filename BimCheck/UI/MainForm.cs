@@ -1,7 +1,7 @@
 using System;
 using System.Drawing;
 using System.Windows.Forms;
-using Autodesk.Revit.DB;
+using Document = Autodesk.Revit.DB.Document;
 using BimCheck.Core;
 using BimCheck.Revit;
 
