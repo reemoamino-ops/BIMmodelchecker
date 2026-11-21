@@ -7,6 +7,5 @@
     <Text>BIM Check</Text>
     <Description>Checks door Mark parameters for missing and duplicate values.</Description>
     <VendorId>BIMCHECK</VendorId>
-    <VisibilityMode>NotVisibleInMacroMode</VisibilityMode>
   </AddIn>
 </RevitAddIns>
